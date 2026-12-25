@@ -1,0 +1,12 @@
+# Checks the part of the style that ruff can check: quotes, line length,
+# imports and logging. The wrapping of arguments is not checked.
+line-length = 79
+
+[lint]
+select = ['E', 'F', 'W', 'I', 'Q', 'G']
+
+[lint.pycodestyle]
+max-doc-length = 72
+
+[lint.flake8-quotes]
+inline-quotes = 'single'
