@@ -13,24 +13,25 @@ project.
 Use the first form that fits into 79 characters. Never mix the forms.
 
 ```python
-# 1. One line. If it fits, do not wrap it.
-send_email(user, subject, body)
+def notify(user: User) -> None:
+    # 1. One line. If it fits, do not wrap it.
+    send_email(user, subject, body)
 
-# 2. All arguments on the second line, the bracket at the end of it,
-#    no comma before the bracket.
-send_email(
-    user, subject, body, attachments=files, reply_to=support_address)
+    # 2. All arguments on the second line, the bracket at the end of it,
+    #    no comma before the bracket.
+    send_email(
+        user, subject, body, attachments=files, reply_to=support_address)
 
-# 3. One argument per line, a comma after the last one, the bracket on
-#    its own line.
-send_email(
-    user,
-    subject,
-    body,
-    attachments=files,
-    reply_to=support_address,
-    retry_policy=RetryPolicy(attempts=3),
-)
+    # 3. One argument per line, a comma after the last one, the bracket on
+    #    its own line.
+    send_email(
+        user,
+        subject,
+        body,
+        attachments=files,
+        reply_to=support_address,
+        retry_policy=RetryPolicy(attempts=3),
+    )
 ```
 
 The arguments are 4 spaces deeper than the line with the call.
